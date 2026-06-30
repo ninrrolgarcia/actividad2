@@ -4,7 +4,7 @@ from api_url import obtener_clima
 
 st.set_page_config(page_title="Clima App", page_icon="☁️")
 
-st.title("Aplicación de Clima con Botón")
+st.title("Aplicación de Clima")
 st.write("Selecciona una ciudad y presiona el botón para consumir la API.")
 
 ciudades = {
